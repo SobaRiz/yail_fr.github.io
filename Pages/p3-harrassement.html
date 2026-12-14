@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#F0EE8D">
+    <title>YAiL</title>
+    <link rel="stylesheet" href="../src/master.css">
+    <link rel="stylesheet" href="../Css/p3-harass.css">
+    <link rel="manifest" href="../manifest.json">
+    <link rel="apple-touch-icon" href="Images/cat_and_none.png">
+</head>
+<script>
+  if ('serviceWorker' in navigator){
+    navigator.serviceWorker.register('../sw.js')
+      .then(() => console.log("SW Registered .html p3 harrassement!"))
+      .catch(err => console.error("Erreur SW via .html p3 harrassement :", err));
+  }
+</script>
+
+<body class="harassBack">
+    <p>harcelement à l'école</p>
+</body>
+</html>
