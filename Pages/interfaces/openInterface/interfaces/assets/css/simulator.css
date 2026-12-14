@@ -1,0 +1,357 @@
+#simulator {
+	width: 100%;
+	min-height: 100%;
+	padding-bottom: 3em;
+	text-align: center;
+	background: var(--bg-1);
+	overflow-y: visible;
+	overflow-x: hidden;
+	font-family: var(--main-font);
+	position: relative;
+}
+
+@media (max-width: 900px) {
+	.ide-simulator {
+		position: absolute !important;
+		left: 0;
+		top: 0;
+		max-width: 100% !important;
+		z-index: 990;
+	}
+
+	#simulator {
+		top: 0;
+		left: 0;
+		min-width: 0px;
+		width: 100% !important; /* the fullscreen mode would shrink it to 60% */
+		height: 100%;
+	}
+
+	/* The simulator already takes the whole screen: its fullscreen button would change nothing. */
+	#simulator_fullscreen,
+	#simulator_autocorrector_fullscreen {
+		display: none !important;
+	}
+
+	/* The hidden fullscreen button stays the last child: round the button before it. */
+	.oi-btn-group-simulator > .btn:has(+ #simulator_fullscreen),
+	.oi-btn-group-simulator > .btn:has(+ #simulator_autocorrector_fullscreen) {
+		border-top-right-radius: var(--bs-btn-border-radius);
+		border-bottom-right-radius: var(--bs-btn-border-radius);
+	}
+}
+
+@media (max-width: 749px) {
+	#simulator-modules {
+		/* overflow: unset !important; */
+		min-width: 0px !important;
+		margin: auto;
+	}
+
+	#simulator-modules .simulator-module .simulator-module-large {
+		height: 100%;
+		width: 50%;
+		min-width: 250px !important;
+		max-width: 250px !important;
+	}
+}
+
+#board-container {
+	position: relative;
+	width: 300px;
+	height: fit-content;
+	margin: auto;
+}
+
+#board-viewer {
+	width: 300px;
+	height: 229px;
+	color-scheme: auto;
+}
+
+#headerOut {
+	min-height: auto;
+	/* room for the board buttons (absolute, top right): the board starts under them */
+	padding-top: 50px;
+}
+
+.simulator-message {
+	margin-top: 10px;
+	font-size: 13px;
+}
+
+.simulator-button-circle {
+	background: lightgray;
+	color: var(--bg-0);
+	width: 30px;
+	height: 30px;
+	margin-left: 2.5px;
+	margin-right: 2.5px;
+}
+
+/* Top right corner of the simulator, at the same place as the button back to the mosaic of the wiring simulator */
+.simulator-board-buttons {
+	display: flex;
+	flex-direction: row;
+	gap: 5px;
+	position: absolute;
+	top: 0;
+	right: 0;
+	margin: 10px;
+	z-index: 2;
+}
+
+.simulator-board-buttons .simulator-button-circle {
+	margin: 0;
+}
+
+#simulator-board-toggler,
+#simulator-board-state,
+#mosaic-mode,
+#wiring-mode,
+#simulator-board-selector,
+#ti83_zone-toggler {
+	border: none;
+	cursor: pointer;
+	position: relative;
+	border-radius: 30%;
+	background-color: var(--vitta-white);
+	box-shadow: 0 0 6px var(--vitta-shadow-color);
+	color: var(--vitta-black);
+	padding: 0.1em;
+	/* icon in the middle of the round button */
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+#mosaic-mode {
+	position: absolute;
+	margin: 10px;
+	right: 0;
+	/* above the wiring canvas container, positioned after it */
+	z-index: 2;
+}
+
+.simulator-mosaic-icon,
+.simulator-wiring-icon {
+	max-width: 16px;
+	max-height: 16px;
+	margin: auto;
+	transform: rotate(90deg);
+}
+
+.simulator-buttons-icon,
+.simulator-board-selector-microship {
+	display: flex;
+	justify-content: center;
+}
+
+.simulator-info-icon {
+	position: relative;
+	top: -5px;
+	right: 10px;
+}
+
+#simulator-board-selector:active,
+#simulator-board-selector[aria-expanded="true"] {
+	background-color: var(--vitta-orange-light);
+	color: var(--vitta-white);
+	opacity: 1;
+	box-shadow: 0px 0px 6px var(--vitta-orange-light);
+}
+
+#simulator-board-selector::after {
+	content: none;
+}
+
+#title-board {
+	border: solid 1px var(--bg-3);
+	box-shadow: 0px 0px 5px var(--bg-3);
+	border-radius: 15px;
+	padding-left: 0.5em;
+	padding-right: 0.5em;
+	overflow: auto;
+	margin: 0 auto 0.5em auto;
+	font-weight: 600;
+	font-size: large;
+	width: fit-content;
+}
+
+.ide-simulator {
+	/* The robot canvas follows the simulator width: a scrollbar taking its place would resize it in a loop. */
+	scrollbar-gutter: stable;
+	background-color: var(--bg-1);
+}
+
+.greyscale {
+	filter: grayscale(1);
+	-webkit-filter: grayscale(1);
+}
+
+
+/* Mode control buttons */
+
+.simulator-buttons {
+	min-height: auto;
+	display: flex;
+	justify-content: center;
+	position: relative;
+}
+
+.control-mode-btn {
+	margin-left: 15px;
+}
+
+.control-capture-btn {
+	margin-left: 15px;
+}
+
+.isFullscreen {
+	display: flex !important;
+	flex-direction: column;
+	justify-content: center !important;
+	align-items: center !important;
+	position: absolute !important;
+	left: 0;
+	top: 0;
+	max-width: 100% !important;
+	z-index: 990;
+}
+
+/* Debug mode panel (buttons: openComponents.css) */
+
+.debugger-text {
+	text-align: center;
+	font-family: var(--main-font);
+	font-weight: 600;
+	font-size: 14px;
+	color: var(--text-0);
+}
+
+#timeout-controls {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	align-items: center;
+	gap: 8px 6px;
+	margin: 8px 0;
+}
+
+/* Space between the pause setting and the next step */
+#timeout-controls #step_forward {
+	margin-left: 14px;
+}
+
+/* Robot simulator */
+
+#robot-sim,
+#cam-sim {
+	border: 3px dotted var(--bg-3);
+}
+
+/* Simulator Switcher */
+
+#simulator-switcher {
+	background: var(--bg-5);
+	padding-bottom: 5px;
+	height: 3em;
+	position: sticky;
+	bottom: 0;
+	max-width: 500px;
+	width: 100%;
+	z-index: 100;
+	order: 999;
+	min-height: auto;
+	display: flex;
+	flex-direction: row;
+}
+
+#simulator-switcher .btn {
+	--bs-btn-border-width: 0;
+	--bs-btn-bg: var(--bg-3);
+	--bs-btn-border-color: var(--bg-3);
+	--bs-btn-color: var(--text-3);
+	--bs-btn-font-weight: 700;
+
+	--bs-btn-active-bg: var(--bg-1);
+	--bs-btn-active-border-color: var(--bg-1);
+	--bs-btn-active-color: var(--vitta-green);
+	border-radius: 0 0 1em 1em;
+	width: 100%;
+}
+
+#simulator-switcher .btn:focus-within {
+	box-shadow: 0px 4px 2px 0rem var(--vitta-blue);
+}
+
+#simulator-switcher .btn:disabled {
+	cursor: not-allowed;
+}
+
+@media (max-width: 900px) {
+	#simulator-switcher {
+		max-width: 100% !important;
+	}
+}
+
+/* Wireless button & tooltip */
+
+#simulator #simulator-multi-info {
+	position: relative;
+	width: auto;
+	margin: 1em auto;
+}
+
+#simulator.visualizer #simulator-radio-info {
+	display: none !important;
+	visibility: hidden !important;
+}
+
+#simulator-multi-info .multi-btn {
+	border: 1px solid var(--text-0-opac29);
+	background: var(--bg-1);
+	border-radius: 0.75em;
+	color: var(--text-0);
+	font-weight: 700;
+	transition: all 0.3s;
+	z-index: 35;
+	position: relative;
+}
+
+#simulator-multi-info .multi-btn:hover {
+	border-color: var(--text-0);
+}
+
+#simulator-multi-info .multi-btn:focus {
+	border-color: var(--text-0);
+	box-shadow: 0px 0px 10px var(--vitta-blue);
+}
+
+#simulator-multi-info .multi-btn img {
+	margin-right: 5px;
+}
+
+.theme-dark #simulator-multi-info .multi-btn img {
+	filter: invert();
+}
+
+@media (max-width: 900px) {
+	#simulator-multi-info {
+		width: fit-content;
+	}
+
+	#simulator-multi-info .interface-tooltip {
+		width: max-content;
+		transform: translateX(-50%);
+		left: 50%;
+		max-width: 350px;
+		margin: 0;
+		top: -140px;
+	}
+}
+
+.raw_input_form {
+	border-radius: 5px;
+	border-color: var(--text-1);
+}

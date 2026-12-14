@@ -1,0 +1,927 @@
+.vitta-modal {
+    width: calc(100% - 3em);
+    min-width: 100px;
+    max-width: 1200px;
+
+    height: auto;
+    max-height: calc(100% - 20vh);
+
+    display: none;
+    padding: 20px;
+
+    background: var(--bg-1);
+    filter: drop-shadow(0 0 3px var(--vitta-shadow-color));
+    border-radius: 20px;
+
+    z-index: 1000;
+
+    overflow-y: auto;
+    flex-direction: column;
+    position: absolute;
+
+    top: 0;
+    left: 0;
+    right: 0;
+
+    margin: 15vh auto;
+
+    font-family: var(--main-font) !important;
+    overflow: visible;
+
+}
+
+/* Fix to counteract the '* { min-height: 0 }' in main.css */
+.vitta-modal * {
+    min-height: auto;
+}
+
+.vitta-modal.vitta-modal-warning .modal-content-div {
+    background-color: var(--bg-1);
+    border-color: var(--bg-2);
+    padding: 0.75rem 1.25rem;
+    border-radius: 10px;
+}
+
+@media (max-width: 800px) {
+    .vitta-modal button {
+        white-space: normal;
+    }
+}
+
+.vitta-modal-warning {
+    z-index: 2000 !important;
+}
+
+/* Short question with two buttons: no need of the whole width */
+#modal-recentlocalproject {
+    width: min(720px, calc(100% - 32px));
+}
+
+/* With enough room, the labels of the two buttons stay on one line */
+@media (min-width: 760px) {
+    #modal-recentlocalproject .vitta-modal-footer button,
+    #modal-recentlocalproject button[id^="modal-recentlocalproject-btn"] {
+        white-space: nowrap;
+    }
+}
+
+@media (min-width: 600px) {
+
+    .vitta-modal-warning,
+    #modal-codeOnly,
+    #modal-codeOnly-info,
+    #modal-codeOnly-exit,
+    #modal-microbit-bluetooth-pairing {
+        width: 50%;
+    }
+}
+
+.vitta-modal-tall {
+    margin-top: 10vh;
+    margin-top: 10dvh;
+    max-height: calc(100vh - 15vh);
+    max-height: calc(100dvh - 15dvh);
+    height: auto;
+}
+
+.vitta-modal-content-container {
+    height: 100%;
+    max-height: 100%;
+
+    display: flex;
+    flex-direction: column;
+
+    /* in case the content overflows and the vitta-modal-content doesn't catch it*/
+    overflow-y: auto;
+}
+
+.vitta-modal-header {
+    width: 100%;
+    display: block;
+    margin-bottom: 0.5rem;
+    text-align: center;
+    flex-shrink: 0;
+}
+
+.vitta-modal-title {
+    font-size: 20px;
+    color: var(--vitta-green);
+    align-items: center;
+    font-weight: bold;
+}
+
+.vitta-modal-title span {
+    margin-inline-start: 5px;
+}
+
+.vitta-modal-content {
+    width: 100%;
+    height: 100%;
+    overflow-y: auto;
+}
+
+.vitta-modal-footer {
+    display: block;
+    margin-top: 0.5rem;
+    flex-shrink: 0;
+}
+
+.vitta-btn {
+    width: auto;
+    height: auto;
+    background-color: var(--bg-3);
+    border: 1px solid transparent;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+.vitta-modal-exit-btn {
+    height: 35px;
+    width: 35px;
+
+    position: absolute;
+    right: 0%;
+    top: 0%;
+    transform: translate(35%, -35%);
+    line-height: 1;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5em;
+
+    --bs-btn-padding-x: 0.15em;
+    --bs-btn-focus-box-shadow: 0px 0px 10px var(--vitta-blue);
+    --bs-btn-border-radius: 50%;
+
+    --bs-btn-color: var(--text-1);
+    --bs-btn-bg: var(--bg-1);
+    --bs-btn-border-color: transparent;
+
+    --bs-btn-hover-color: var(--text-1);
+    --bs-btn-hover-bg: var(--bg-3);
+    --bs-btn-hover-border-color: transparent;
+
+    --bs-btn-active-color: var(--text-2);
+    --bs-btn-active-bg: var(--bg-3);
+    --bs-btn-active-border-color: transparent;
+}
+
+.vitta-modal-exit-btn:focus,
+.vitta-modal-exit-btn:focus-visible {
+    box-shadow: 0px 0px 10px var(--vitta-blue) !important;
+}
+
+.vitta-btn:hover {
+    background-color: var(--vitta-red) !important;
+}
+
+.modal-footer-div {
+    width: 100%;
+    display: flex;
+}
+
+.modal-content-div {
+    width: 100%;
+    max-width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.modal-message-noUser {
+    text-align: center;
+    width: 100%;
+}
+
+/* Custom rules */
+/* Precise the modal affected like followed */
+
+div#modal-openproject .vitta-modal-content {
+    height: 100%;
+    max-height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+div#modal-openproject .modal-content-div {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    max-height: 100%;
+    flex-grow: 1;
+}
+
+div#modal-openproject .modal-content-div>*:not(#projects-tree) {
+    flex-shrink: 0;
+}
+
+div#modal-openproject .modal-content-div>#projects-tree {
+    padding: 15px 20px;
+    background-color: var(--bg-1);
+    border-radius: 10px;
+
+    overflow: auto;
+    height: auto;
+    flex-direction: column;
+    flex-shrink: 1;
+}
+
+/* Search field */
+
+div#modal-openproject #search-project-input {
+    border-color: var(--vitta-green);
+}
+
+div#modal-openproject #search-project-input:focus {
+    border-color: var(--vitta-green);
+}
+
+/* Mobile app offline (openProjectBtn): the message, "My projects" and the import tab only */
+div#modal-openproject .openproject-offline-message {
+    display: none;
+}
+div#modal-openproject.openproject-offline .openproject-offline-message {
+    display: block;
+    margin: 2em 1em;
+    text-align: center;
+    font-size: 1.1em;
+}
+div#modal-openproject.openproject-offline .openproject-tab-btn:not(#my-openproject-subtitle, #local-projects-list),
+div#modal-openproject.openproject-offline .openproject-tab-panel:not(#my-projects-list, #local-projects-panel) {
+    display: none !important;
+}
+
+/* Tabs bar */
+
+div#modal-openproject .openproject-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25em;
+    border-bottom: 2px solid var(--bg-3);
+}
+
+div#modal-openproject .openproject-tab-btn {
+    appearance: none;
+    background: transparent;
+    border: none;
+    border-bottom: 3px solid transparent;
+    color: var(--text-2);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.45em;
+    padding: 0.6em 0.9em;
+    font-weight: 600;
+    font-size: 0.95em;
+    white-space: nowrap;
+    transition: color 0.2s, border-color 0.2s;
+    margin-bottom: -2px;
+}
+
+div#modal-openproject .openproject-tab-btn:hover {
+    color: var(--text-1);
+}
+
+div#modal-openproject .openproject-tab-btn.active {
+    color: var(--vitta-green);
+    border-bottom-color: var(--vitta-green);
+}
+
+div#modal-openproject .openproject-tab-btn .project-count {
+    background-color: var(--bg-3);
+    color: var(--vitta-white);
+    border-radius: 999px;
+    padding: 0.05em 0.55em;
+    font-size: 0.75em;
+    font-weight: 700;
+}
+
+div#modal-openproject .openproject-tab-btn.active .project-count {
+    background-color: var(--vitta-green);
+    color: var(--vitta-white);
+}
+
+/* Tab panels */
+
+div#modal-openproject .openproject-tab-panel {
+    display: none;
+}
+
+div#modal-openproject .openproject-tab-panel.active {
+    display: block;
+}
+
+div#modal-openproject .openproject-tab-panel .open-project-content {
+    display: block;
+    overflow-y: visible;
+}
+
+/* Project cards */
+
+div#modal-openproject .project-item {
+    display: flex;
+    align-items: center;
+    gap: 1em;
+    padding: 0.9em 0.25em;
+    border-bottom: 1px solid var(--bg-3);
+}
+
+div#modal-openproject .project-item:last-child {
+    border-bottom: none;
+}
+
+div#modal-openproject .project-thumb {
+    flex-shrink: 0;
+    width: 3em;
+    height: 3em;
+    border-radius: 10px;
+    background: var(--bg-3);
+    color: var(--vitta-green);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3em;
+}
+
+div#modal-openproject .project-body {
+    flex: 1 1 auto;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.2em;
+}
+
+div#modal-openproject .project-info {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5em;
+}
+
+div#modal-openproject .project-name {
+    font-weight: 700;
+    color: var(--text-1);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    max-width: 100%;
+}
+
+div#modal-openproject .project-badge,
+div#modal-openproject .project-tag {
+    font-size: 0.72em;
+    font-weight: 600;
+    color: var(--text-2);
+    background-color: var(--bg-3);
+    border-radius: 999px;
+    padding: 0.1em 0.6em;
+    white-space: nowrap;
+}
+
+/* Mobile app: not synced yet. Dark text on light orange: small bold text needs 4.5:1 */
+div#modal-openproject .project-badge-pending {
+    color: #7a3e00;
+    background-color: #ffe3c2;
+}
+
+div#modal-openproject .project-date,
+div#modal-openproject .project-author {
+    font-size: 0.78em;
+    color: var(--text-2);
+}
+
+div#modal-openproject .project-actions {
+    flex-shrink: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4em;
+    justify-content: flex-end;
+}
+
+div#modal-openproject .project-actions .btn {
+    border-radius: 999px;
+    font-size: 0.75em !important;
+    padding: 0.4em 0.9em;
+}
+
+@media (max-width: 700px) {
+    div#modal-openproject .project-item {
+        flex-wrap: wrap;
+    }
+
+    div#modal-openproject .project-actions {
+        width: 100%;
+        justify-content: flex-start;
+    }
+}
+
+/* Local import tab */
+
+div#modal-openproject #local-projects-panel .file-input,
+div#modal-openproject #local-projects-panel .file-preview {
+    display: flex;
+    flex-direction: column;
+}
+
+div#modal-openproject #local-projects-panel .file-preview {
+    background-color: var(--bg-1);
+    border-radius: 10px !important;
+}
+
+div#modal-shareproject .tab-pane {
+    background-color: var(--bg-1);
+    border: 1px solid var(--text-0);
+    border-radius: 0 10px 10px 10px;
+    padding: 1em 2em;
+}
+
+div#modal-shareproject .nav-tabs {
+    border-bottom: 0 !important;
+}
+
+div#modal-shareproject #modal-shareproject-options-title b i {
+    transition: all 0.8s
+}
+
+div#modal-shareproject #modal-shareproject-options-title[aria-expanded='false'] b i {
+    transform: rotate(-90deg);
+}
+
+div#modal-gpsmap {
+    height: 70vh;
+}
+
+.caret-circle {
+    width: 25px;
+    height: 25px;
+    background-color: var(--bg-2);
+    border-radius: 50%;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.caret-title {
+    font-size: 0.8rem;
+    vertical-align: sub;
+}
+
+p[aria-expanded='true'] .caret-title {
+    transition-duration: 0.8s;
+    transform: rotate(90deg);
+}
+
+#modal-ch340-driver {
+    max-width: 40vw;
+}
+
+.modal-ch340-driver-tutorial {
+    margin-top: -100px;
+}
+
+.modal-ch340-driver-img {
+    max-width: 100%;
+    height: auto;
+}
+
+.modal-settings-auto-scroll {
+    display: flex;
+    align-items: center;
+}
+
+#modal-thymio-select {
+    max-width: 400px;
+}
+
+.local-compilation-download-area {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    margin: 0em 0em 1em 0em;
+    height: 2em;
+}
+
+.compilation-progress-bar-wrapper {
+    position: relative;
+	width: 50%;
+	height: 2em;
+	background-color: var(--bg-3);
+	border: 2px solid var(--bg-5);
+	border-radius: 256px;
+    overflow: hidden;
+}
+
+.compilation-progress-bar {
+    width: 100%;
+	height: 2em;
+	background-color: var(--vitta-green-dark);
+	border-radius: 2em;
+	position: absolute;
+	top: -2px;
+	text-align: center;
+	line-height: 2em;
+	color: var(--bg-0);
+	font-size: 1rem;
+	font-weight: 600;
+    transform-origin: left;
+	transition: transform 0.2s linear;
+}
+
+.local-compilation-spinner {
+    width: 2rem;
+}
+
+.local-compilation-loading-area {
+    display: flex;
+    align-items: center;
+    min-height: 2rem;
+    margin: 0em 0em 1em 0em;
+}
+
+.local-compilation-compilation-area {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    margin: 0em 0em 1em 0em;
+    height: 2em;
+}
+
+.local-compilation-info {
+    width: 100%;
+    justify-content: left;
+    align-items: center;
+    display: none;
+}
+
+.compilation-progress-label {
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    font-weight: 600;
+    text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000;
+}
+
+.local-compilation-compilation-done {
+    display: none;
+}
+
+.turtle-validation-modal-notice-wrapper {
+    margin: 1.5em;
+}
+
+.turtle-validation-modal-notice {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 1em;
+}
+
+.turtle-validation-modal-notice i {
+    font-size: 5em;
+}
+
+.turtle-validation-modal-notice p {
+    font-weight: 600;
+    margin-top: 1em;
+}
+
+.turtle-validation-modal-notice-passed i {
+    color: var(--vitta-green);
+}
+
+.turtle-validation-modal-notice-passed p {
+    color: var(--vitta-green);
+}
+
+.turtle-validation-modal-notice-failed i {
+    color: var(--vitta-red);
+}
+
+.turtle-validation-modal-notice-failed p {
+    color: var(--vitta-red);
+}
+
+.turtle-validation-modal-notice-no-turtle-course i {
+    color: var(--vitta-red);
+}
+
+.turtle-validation-modal-notice-no-turtle-course p {
+    color: var(--vitta-red);
+}
+
+.turtle-validation-modal-images-compare-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 2em;
+}
+
+.turtle-validation-modal-images-compare-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.turtle-validation-modal-image {
+    width: 60%;
+}
+
+.turtle-record-container {
+    display: flex;
+    justify-content: center;
+    border: 1px solid #77777777;
+    border-radius: 5px;
+    background-color: var(--bg-1);
+    padding: 10px;
+    overflow: auto;
+}
+
+.turtle-exercise-creation-image {
+    margin-top: .5rem;
+    display: none;
+}
+
+.turtle-autocorrector-uptodate-notice {
+    color: var(--vitta-orange);
+    display: none;
+    text-align: center;
+}
+
+@media (max-width: 1000px) {
+    div#modal-blocklysettings {
+        width: 80%;
+    }
+}
+
+@media (max-width: 850px) {
+    div#modal-blocklysettings {
+        width: 90%;
+    }
+}
+
+@media (max-width: 769px) {
+
+    div#modal-blocklysettings #blocks-settings-style,
+    div#modal-blocklysettings #blocks-settings-font,
+    div#modal-blocklysettings #toolbox-settings {
+        padding-top: 10px;
+    }
+}
+
+.custom-shadow {
+    box-shadow: #00000042 0px 0px 3px 3px;
+}
+
+/* Board Choice Modal Styles */
+div#esp32-board-selector .vitta-modal-content,
+div#arduino-board-selector .vitta-modal-content {
+    height: 100%;
+    max-height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+div#esp32-board-selector .modal-content-div,
+div#arduino-board-selector .modal-content-div {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    max-height: 100%;
+    flex-grow: 1;
+}
+
+.board-selector-content {
+	padding: 20px;
+}
+
+.board-selector-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+	gap: 20px;
+	margin-bottom: 20px;
+}
+
+.board-option {
+	position: relative;
+}
+
+.board-option input[type="radio"] {
+	position: absolute;
+	opacity: 0;
+	pointer-events: none;
+	width: 0;
+	height: 0;
+	margin: 0;
+	padding: 0;
+}
+
+.board-card {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	padding: 15px;
+	border: 1px solid #e0e0e0;
+	border-radius: 8px;
+	cursor: pointer;
+	background-color: var(--bg-0);
+	height: 100%;
+	box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+	transition: all 0.3s ease;
+}
+
+.board-card:hover {
+	border-color: var(--vitta-green);
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+	transform: translateY(-2px);
+}
+
+.board-option input[type="radio"]:checked + .board-card {
+	border: 2px solid var(--vitta-green);
+}
+
+.board-image {
+	width: 100%;
+	height: 120px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	margin-bottom: 10px;
+}
+
+.board-image img {
+	max-width: 100%;
+	max-height: 100%;
+	object-fit: contain;
+}
+
+.board-name-container {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	width: 100%;
+}
+
+.board-radio-indicator {
+	width: 16px;
+	height: 16px;
+	border: 2px solid #d0d0d0;
+	border-radius: 50%;
+	position: relative;
+	flex-shrink: 0;
+	transition: all 0.2s ease;
+}
+
+.board-option input[type="radio"]:checked + .board-card .board-radio-indicator {
+	border-color: var(--vitta-green);
+}
+
+.board-option input[type="radio"]:checked + .board-card .board-radio-indicator::after {
+	content: '';
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	width: 8px;
+	height: 8px;
+	background-color: var(--vitta-green);
+	border-radius: 50%;
+}
+
+.board-name {
+	font-size: 14px;
+	font-weight: 600;
+	text-align: center;
+	color: var(--text-1);
+}
+
+.board-selector-footer-container {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 15px;
+}
+
+.board-choice-validate-btn {
+	min-width: 150px;
+	padding: 10px 30px;
+}
+
+.board-selector-links {
+	justify-content: flex-start;
+	flex-wrap: wrap;
+	width: 100%;
+	padding-left: 0;
+}
+
+.board-selector-link {
+	display: flex;
+	color: #1978c4;
+	text-decoration: underline;
+	font-size: 14px;
+	transition: color 0.2s ease;
+}
+
+.board-selector-link:hover {
+	color: #145a93;
+}
+
+.theme-dark .board-selector-link {
+	color: #6ea8fe;
+}
+.theme-dark .board-selector-link:hover {
+	color: #9ec5fe;
+}
+
+.board-selector-shield-grove {
+    display: flex;
+    align-items: center;
+}
+
+.simple-box-shadow-element {
+    background-color: var(--bg-1);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+/* Import of a project file (open project modal): click or drag and drop (project_panel.js, importProjectFile) */
+.import-dropzone {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    min-height: 200px;
+    margin: 0;
+    padding: 28px 16px;
+    border: 2px dashed var(--bg-4);
+    border-radius: 12px;
+    background-color: var(--bg-2);
+    color: var(--text-1);
+    font-family: var(--main-font);
+    cursor: pointer;
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+/* The children don't get the drag events (no flickering of the highlight) */
+.import-dropzone > :not(input) {
+    pointer-events: none;
+}
+
+.import-dropzone:hover,
+.import-dropzone.is-dragover {
+    border-color: var(--vitta-green);
+    background-color: rgba(var(--vitta-green-rgb), 0.08);
+}
+
+.import-dropzone:focus-within {
+    box-shadow: var(--vitta-focus-box-shadow);
+}
+
+.import-dropzone-icon {
+    font-size: 2.4em;
+    color: var(--vitta-green);
+}
+
+.import-dropzone-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--text-0);
+}
+
+.import-dropzone-button {
+    padding: 6px 18px;
+    border-radius: 50vh;
+    background-color: var(--vitta-green);
+    color: var(--vitta-white);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.import-dropzone-extensions {
+    font-size: 12px;
+    color: var(--text-2);
+}
+
+/* Native input: hidden but still reachable with the keyboard */
+.import-dropzone-input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+    overflow: hidden;
+}
+
+/* Screenshot of the blocks (camera button of the workspace): two lists and a button only */
+#modal-blocks-screenshot {
+    max-width: 420px;
+}
