@@ -1,0 +1,31 @@
+
+
+.btnFire {
+    position: relative;
+    cursor : pointer;
+    background-color: (#fff2, transparent);
+    background-image: url("../Images/fireFighter.png");
+    background-size: cover;
+    background-position: center;
+    width: 300px;
+    height: 300px;
+    display: block;
+    /*border-radius: 3em;
+    border: 10px solid #50027D;*/
+}
+.btnHarras {
+    position: relative;
+    cursor : pointer;
+    background-color: (#fff2, transparent);
+    background-image: url("../Images/bubbleChat.png");
+    background-size: cover;
+    background-position: center;
+    width: 300px;
+    height: 300px;
+    display: block;
+    /*border-radius: 3em;
+    border: 10px solid #50027D;*/
+}
+
+
+/*FORMAT MOBILE*/

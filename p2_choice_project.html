@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="red">
+    <title>YAiL</title>
+    <link rel="stylesheet" href="./src/master.css">
+    <link rel="stylesheet" href="./Css/p2.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="../Images/cat_and_none.png">
+</head>
+<script>
+  if ('serviceWorker' in navigator){
+    navigator.serviceWorker.register('./sw.js')
+      .then(() => console.log("SW Registered .html p2!"))
+      .catch(err => console.error("Erreur SW via .html p2:", err));
+  }
+</script>
+
+<body class="allBack">
+    <div class="box">
+
+        <div>
+            <a class="btnHarras" href="Pages/p3-harrassement.html" target="_blank"></a>
+        </div>
+
+        <div>
+            <a class="btnFire" href="Pages/p3-fire.html"></a>
+        </div>
+    </div>
+</body>
+</html>

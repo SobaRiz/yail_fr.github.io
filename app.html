@@ -1,0 +1,82 @@
+<!--PARTIE 1-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#377771">
+    <title>YAiL</title>
+    <link rel="stylesheet" href="./src/master.css">
+    <link rel="stylesheet" href="./Css/index.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="Images/cat_and_none.png">
+</head>
+<script>
+  if ('serviceWorker' in navigator){
+    navigator.serviceWorker.register('./sw.js')
+      .then(() => console.log("SW Registered .html!"))
+      .catch(err => console.error("Erreur SW via .html :", err));
+  }
+</script>
+
+
+
+
+<!--PARTIE 2-->
+<body class="allBack">
+    <script src="./src/index.js"></script>
+    <main class="center">
+
+        <!--COMPOSANT GLOBAL OEIL-->
+        <div class="all">
+            <!--BOUTON CACHE-->
+            <a href="p2_choice_project.html">
+                <button class="hidden_btn" onclick="window.location.href => './p2_choice_project.html';">
+                    InvisiGirl
+                </button>
+            </a>
+            <div>
+                <!--PAUPIERE-->
+                <div class="anchor">
+                    <span></span>
+                </div>
+                <!--PUPILLE-->
+                <div class="eyes">
+                    <span></span>
+                </div>
+            </div>
+        </div>
+
+        <!--FAISONS SAUTER UN BOUTON ICI-->
+        <div class="jumpingButton" onclick="alert('sushis')">
+            <img src="./Images/flecheRouge.png" class="img-responsive">
+        </div>
+
+    </main>
+
+    <!--BOUTON PRINCIPAL A CLIQUER-->
+    <h1>
+        <a href="https://www.youtube.com/watch?v=v7ScGV5128A" target="_blank">
+            <center>Rick Roll !</center>
+        </a>
+    </h1>
+
+
+    <!--BOUTTON LOAN-->
+    <!--<h1>
+        <a href="https://tenor.com/fr/view/really-oh-really-smirk-gif-9505127128046064117" target="_blank">
+            <button class="btnLoan"></button>
+        </a>
+    </h1>-->
+    <!--BOUTON EMMA-ROSE-->
+        <!--<a class="btnEmRo" href="https://www.myinstants.com/fr/index/fr/" target="_blank">
+            Emma-Rose
+        </a>-->
+    <!--BOUTON PAULINE-->
+        <!--<a class="btnPauline" href="" target="_blank">
+            aprender a dudar es aprender a pensar
+        </a>-->
+
+</body>
+
+</html>

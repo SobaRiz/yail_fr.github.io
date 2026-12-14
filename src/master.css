@@ -1,11 +1,68 @@
 body {
     margin: 0;
-    background-color: #BDBD62;
+    /*background-color: #BDBD62;*/
 }
 main{
     /*??????????????*/
 }
 
+:root {
+  --accent-color: oklch(0.7349 0.1726 45.09);
+  --minime-color: oklch(0.8831 0.0749 58.08);
+  --dark-accent-color: oklch(0.629 0.1479 30.81);
+  --dark-minime-color: oklch(0.9023 0.0377 28.05);
+}
+
+
+
+
+.testBack{background-color: var(--accent-color);}
+.fireBack{background-color: #ED7F6B;}
+.harassBack{background-color: #ACC49F;}
+.allBack{background-color: #ffe8d4;}
+
+.center{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    min-height: 100dvh;
+}
+
+@media (max-width: 600px) {
+    body{background-color: pink;}
+
+    .box {
+        justify-content: center;
+        align-items: center;
+        gap: 2rem;
+        min-height: 100dvh;
+        display: flex;
+        flex-direction: column;
+    }
+}
+
+.topnav {
+    background: linear-gradient(#fff2, transparent);
+    /*overflow: hidden;*/
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 25px 25px rgba(0, 0, 0, 0.25);
+    display: flex;
+}
+
+.box {
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    min-height: 100dvh;
+    display: flex;
+    background-color: transparent;
+    border: none;
+    box-shadow: none;
+}
+
+
+/*BOUTONS JEUNES - Activité Yail*/
 .btnLoan{
     position: absolute;
     background-color: #FFE9B8 ;
@@ -16,13 +73,9 @@ main{
     border-radius: 5em;
     cursor : pointer;
 }
-
 .btnEmRo{
-    position: absolute;
+    position: relative;
     cursor : pointer;
-
-
-
     background-color: #F5C6F7 ;
     width: 10%;
     height: 10%;
@@ -30,139 +83,13 @@ main{
     border: 3px solid #D97FE3;
     border-radius: 10em;
 }
-
 .btnPauline{
-    position: absolute;
+    position: relative;
     cursor : pointer;
-
-
-
     background-color: #0dfc0d ;
-    width: 45%;
-    height: 91%;
+    width: 10%;
+    height: 10%;
     padding: 5;
-    border: 32px solid #fc0d0d;
+    border: 5px solid #fc0d0d;
     border-radius: 10em;
-}
-
-
-.center{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    min-height: 100vh;
-    min-height: 100dvh;
-}
-
-
-/*BOUTON CACHE*/
-.hidden_btn {
-    position: absolute;
-    animation: none;
-    transform: none;
-    opacity: 0;
-    cursor: pointer;
-    z-index: 10;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    padding: 0;
-    border: 0;
-}
-.all:hover .hidden_btn {
-    opacity: 1;
-    z-index: 1;
-}
-
-
-/*BOUTON SAUTANT*/
-.jumpingButton {
-    position: absolute;
-    background: none;
-    top: 85%;
-    width: min(300px, 100vw);
-    aspect-ratio: 1 / 1;
-    height: auto;
-    opacity: 1;
-    border: 1px solid #FAC8F0;
-    cursor: pointer;
-    animation: crousty 1s infinite;
-}
-.img-responsive {
-    max-width: 100%;
-    height: auto;
-}
-
-/*COMPOSANTS GLOBAL OEIL*/
-.all {
-  position: relative;
-  flex: none;
-  width: 200px;
-  height: 200px;
-  border-radius: 50%;
-  background: #fff;
-  border: 8px solid #FAC8F0;
-  overflow: hidden;
-}
-
-
-/*PAUPIERE*/
-.anchor::after {
-  content: '';
-  position: absolute;
-  left: 0;
-  top: -50%;
-  width: 100%;
-  height: 100%;
-  /*Vous pouvez choisir ma couleur comme vous le souhaitez, toujours en RGB*/
-  background: #ED3E3E;
-  /*z-index: 5;*/
-  border-bottom: 8px solid #131a1d;
-  box-sizing: border-box;
-  animation: eyeShade 6s infinite;
-}
-
-/*PUPILLE*/
-.eyes::before {
-  content: '';
-  position: absolute;
-  left: 94px;
-  bottom: 58px;
-  width: 32px;
-  z-index: 2;
-  height: 32px;
-  background: #111;
-  border-radius: 50%;
-  animation: starfoulla 6s infinite;
-}
-
-/*ANIMATION PAUPIERE*/
-@keyframes eyeShade {
-  0%        {transform: translateY(0)}
-  20%       {transform: translateY(5px)}
-  40%, 50%  {transform: translateY(-5px)}
-  60%       {transform: translateY( -8px)}
-  75%       {transform: translateY( 5px)}
-  95%       {transform: translateY(10px)}
-  100%      {transform: translateY(0px)}
-}
-
-/*ANIMATION PUPILLE*/
-@keyframes starfoulla {
-  0%        {transform: translate(0 , 0)}
-  20%       {transform: translate(0px , 5px)}
-  40%, 50%  {transform: translate(0px , -5px)}
-  60%       {transform: translate(-10px , -5px)}
-  75%       {transform: translate(-20px , 5px)}
-  95%       {transform: translate(0 , 10px)}
-  100%      {transform: translate(0 , 0px)}
-}
-
-/*ANIMATION BOUTON SAUTANT*/
-@keyframes crousty {
-  0%, 100% {transform: translateY(-75%);
-            animation-timing-function: cubic-bezier(0.8, 0, 1, 1);}
-
-  50% {transform: translateY(0);
-      animation-timing-function: cubic-bezier(0, 0, 0.2, 1);}
 }

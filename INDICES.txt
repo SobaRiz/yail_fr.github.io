@@ -1,0 +1,28 @@
+MASTER.CSS
+-------------------------
+A REMPLACER  : /*lettre ou chiffre*/
+--------------------------
+a : Le mot manquant sers à CENTRER tous ce qui me touche et je suis en ANGLAIS
+b : Je signifie "caché" en anglais
+c : Je dois être en pleine forme (et j'adore les pourcentages)
+d : Je suis la pire note à avoir
+e : "A--O--T- CINEMA"
+f : je suis très gras mais tellement bon
+
+
+
+
+INDEX.HTML
+[On expliquera la partie 1 à l'oral s'il y a le temps ou des questions, concentrés vous sur la partie 2]
+-----------------------------
+A REMPLACER : <!--lettre ou chiffre-->
+-----------------------------
+
+1 : "corps" en anglais
+2 : a la rentrée on m'a mis dans une nouvelle "..." (sans e)
+3 : Ecrivez un message court de votre choix
+
+---
+
+main : on centre le tout au milieu de la page
+div : on appel les actions nommées au dessus dans les "" tous seuls
