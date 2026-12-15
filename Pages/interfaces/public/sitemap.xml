@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap>
+    <loc>https://fr.vittascience.com/sitemap-fr.xml</loc>
+    <lastmod>2026-06-20</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://en.vittascience.com/sitemap-en.xml</loc>
+    <lastmod>2026-06-20</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://es.vittascience.com/sitemap-es.xml</loc>
+    <lastmod>2026-06-20</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://it.vittascience.com/sitemap-it.xml</loc>
+    <lastmod>2026-06-20</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://ar.vittascience.com/sitemap-ar.xml</loc>
+    <lastmod>2026-06-20</lastmod>
+  </sitemap>
+</sitemapindex>

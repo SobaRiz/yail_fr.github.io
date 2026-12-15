@@ -1,0 +1,91 @@
+# Robots.txt Vittascience
+# Mis à jour le 2026-11-08 (passe Search Console)
+# Contact: support@vittascience.com
+#
+# Principe : robots.txt ne sert qu'aux ressources techniques jamais liées
+# publiquement et aux URL porteuses de jetons. Tout le reste est explorable :
+# l'indexation est pilotée par la balise canonical et la meta robots de chaque
+# page (une URL bloquée ici ne peut pas transmettre ces signaux à Google).
+
+User-agent: *
+Allow: /
+
+# Dossiers administratifs et techniques
+Disallow: /vittadmin/
+Disallow: /cronTasks/
+Disallow: /temporaryKeys/
+Disallow: /vendor/
+Disallow: /node_modules/
+Disallow: /DAO/
+Disallow: /emailTemplates/
+Disallow: /cmd/
+Disallow: /database/
+Disallow: /routing/
+Disallow: /services/
+Disallow: /.git/
+Disallow: /.github/
+Disallow: /models/
+Disallow: /plugins/
+Disallow: /vitta_logger/
+Disallow: /utils/
+Disallow: /bin/
+Disallow: /tables/
+Disallow: /simplesaml/
+Disallow: /lti/
+Disallow: /lti13/
+
+# APIs et endpoints techniques
+Disallow: /api/
+Disallow: */post/
+Disallow: */get/
+Disallow: */delete/
+
+# Contenu utilisateur privé
+Disallow: /files/
+Disallow: /public/content/user_data/
+Disallow: /content/user_data/
+Allow: /public/content/user_data/tuto_img/
+Allow: /public/content/user_data/exp_img/
+Allow: /content/user_data/tuto_img/
+Allow: /content/user_data/exp_img/
+
+# URL porteuses d'un jeton ou d'un identifiant de session
+Disallow: /*?*sessionId=
+Disallow: /*?*token=
+Disallow: /*?*authkey=
+Disallow: /*?*userid=
+
+# Classroom privé
+Disallow: /classroom/save_classrooms
+Disallow: /classroom/group_invitation
+Disallow: /classroom/confirm_account
+Disallow: /classroom/confirm_email_update
+Disallow: /classroom/password_manager
+Disallow: /classroom/disconnect
+
+# Dossiers de développement et tests
+Disallow: /e2e/
+Disallow: /tests/
+Disallow: /test/
+Disallow: /demo/
+Disallow: /dev/
+Disallow: /gulp/
+
+# Types de fichiers à exclure
+Disallow: /*.log$
+Disallow: /*.sql$
+Disallow: /*.bak$
+Disallow: /*.tmp$
+Disallow: /*.zip$
+Disallow: /*.tar$
+
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+Sitemap: https://fr.vittascience.com/sitemap.xml

@@ -1,0 +1,818 @@
+{
+  "affiliate": {
+    "fr": {
+      "title": "Programme d'affiliation Vittascience — recommandez Premium",
+      "desc": "Professionnels de l'éducation : recommandez Vittascience Premium et touchez une commission sur chaque abonnement souscrit via votre lien, renouvellements compris."
+    },
+    "en": {
+      "title": "Vittascience affiliate programme — recommend Premium",
+      "desc": "Education professionals: recommend Vittascience Premium and earn a commission on every subscription taken out through your link, renewals included."
+    }
+  },
+  "affiliateDashboard": {
+    "fr": {
+      "title": "Mon espace affilié — Vittascience",
+      "desc": "Votre lien d'affiliation, vos statistiques, votre cagnotte et vos demandes de virement."
+    },
+    "en": {
+      "title": "My affiliate area — Vittascience",
+      "desc": "Your affiliate link, statistics, balance and transfer requests."
+    }
+  },
+  "webinars": {
+    "fr": {
+      "title": "Webinaires Vittascience — IA, programmation, robotique",
+      "desc": "Inscrivez-vous aux prochains webinaires Vittascience et retrouvez les replays des sessions passées : IA, programmation, robotique et ressources pédagogiques."
+    },
+    "en": {
+      "title": "Vittascience Webinars — AI, programming, robotics",
+      "desc": "Sign up for upcoming Vittascience webinars and watch replays of past sessions: AI, programming, robotics and teaching resources."
+    }
+  },
+  "newsletterHistory": {
+    "fr": {
+      "title": "Historique des newsletters Vittascience",
+      "desc": "Retrouvez toutes les newsletters Vittascience : nouveautés de la plateforme, webinaires, ressources pédagogiques et projets d'enseignants autour de l'IA et de la programmation."
+    }
+  },
+    "default": {
+        "fr": {
+            "title": "Vittascience — L'apprentissage du numérique et de l'IA pour tous",
+            "desc": "Une plateforme intuitive pour apprendre à coder, découvrir les sciences et s’initier à l’intelligence artificielle (IA) avec Arduino, Python, micro:bit et plus."
+        },
+        "en": {
+            "title": "Vittascience — Discover Coding, Science & AI Made Simple",
+            "desc": "An intuitive platform to learn coding, explore science, and get started with Artificial Intelligence (AI) using Arduino, Python, micro:bit and more."
+        }
+    },
+    "vittamap": {
+        "fr": {
+            "title": "Vittamap — Projets de la communauté Vittascience",
+            "desc": "Explorez la carte interactive des projets partagés par les utilisateurs de Vittascience : programmation, robotique, électronique et bien plus."
+        },
+        "en": {
+            "title": "Vittamap — Projects from the Vittascience Community",
+            "desc": "Explore the interactive map of projects shared by Vittascience users: coding, robotics, electronics and more."
+        }
+    },
+    "code": {
+        "fr": {
+            "title": "Vittascience — Programmation en ligne avec Arduino, micro:bit et STM32",
+            "desc": "Environnement de programmation en ligne pour apprendre à coder facilement avec Arduino, micro:bit, STM32, Texas Instruments et d'autres plateformes. Accessible, intuitif et conçu pour l'enseignement."
+        },
+        "en": {
+            "title": "Vittascience — Online Programming with Arduino, micro:bit and STM32",
+            "desc": "An online coding environment to learn programming easily with Arduino, micro:bit, STM32, Texas Instruments and other platforms. Accessible, intuitive, and designed for education."
+        }
+    },
+    "login": {
+        "fr": {
+            "title": "Vittascience — Connexion",
+            "desc": "Connectez-vous à votre compte Vittascience pour accéder à vos informations."
+        },
+        "en": {
+            "title": "Vittascience — Login",
+            "desc": "Connect to your Vittascience account to access your informations."
+        }
+    },
+    "shop": {
+        "fr": {
+            "title": "Vittascience — Boutique en ligne : Produits et Kits Éducatifs",
+            "desc": "Explorez notre boutique en ligne pour découvrir des produits et kits éducatifs innovants, conçus pour stimuler la curiosité et l'apprentissage scientifique."
+        },
+        "en": {
+            "title": "Vittascience — Online Shop: Educational Products & Kits",
+            "desc": "Explore our online shop to discover innovative educational products and kits designed to spark curiosity and enhance scientific learning."
+        }
+    },
+    "passwordRecovery": {
+        "fr": {
+            "title": "Vittascience — Récupération de mot de passe",
+            "desc": "Récupérez le mot de passe de votre compte Vittascience."
+        },
+        "en": {
+            "title": "Vittascience — Password recovery",
+            "desc": "Recover your Vittascience account password."
+        }
+    },
+    "hire": {
+        "fr": {
+            "title": "Vittascience — Rejoignez notre équipe",
+            "desc": "Chez Vittascience, nous recherchons des talents passionnés pour rejoindre notre équipe dynamique et contribuer à l’innovation éducative."
+        },
+        "en": {
+            "title": "Vittascience — Join Our Team",
+            "desc": "At Vittascience, we’re looking for passionate talents to join our dynamic team and contribute to educational innovation."
+        }
+    },
+    "about": {
+        "fr": {
+            "title": "Vittascience — Qui sommes-nous ?",
+            "desc": "Découvrez l’histoire de Vittascience, notre mission, notre équipe et comment nous contacter."
+        },
+        "en": {
+            "title": "Vittascience — Who We Are",
+            "desc": "Learn about the story of Vittascience, our mission, our team, and how to get in touch."
+        }
+    },
+    "arduino": {
+        "fr": {
+            "title": "Vittascience — Arduino",
+            "desc": "Interface de programmation pour les cartes Arduino (UNO, Nano, Mega, R4 WiFi, ...)"
+        },
+        "en": {
+            "title": "Vittascience — Arduino",
+            "desc": "Programming interface for the Arduino boards (UNO, Nano, Mega, R4 WiFi, ...)"
+        }
+    },
+    "microbit": {
+        "fr": {
+            "title": "Vittascience — Micro:bit",
+            "desc": "Interface de programmation pour la carte BBC micro:bit."
+        },
+        "en": {
+            "title": "Vittascience — Micro:bit",
+            "desc": "Programming interface for the BBC micro:bit board."
+        }
+    },
+    "python": {
+        "fr": {
+            "title": "Vittascience — Python",
+            "desc": "Interface de programmation pour Python 3 pensée pour l'éducation."
+        },
+        "en": {
+            "title": "Vittascience — Python",
+            "desc": "Programming interface for Python 3 designed for education."
+        }
+    },
+    "adacraft": {
+        "fr": {
+            "title": "Vittascience — Adacraft",
+            "desc": "Prolongement de Scratch qui permet l’initiation à l’intelligence artificielle et un lien vers des microcontrôleurs."
+        },
+        "en": {
+            "title": "Vittascience — Adacraft",
+            "desc": "Extension of Scratch that allows the introduction to artificial intelligence and a link to microcontrollers."
+        }
+    },
+    "wb55": {
+        "fr": {
+            "title": "Vittascience — NUCLEO-WB55",
+            "desc": "Interface de programmation pour la carte Nucleo-64 avec le microcontrôleur STM32WB55"
+        },
+        "en": {
+            "title": "Vittascience — NUCLEO-WB55",
+            "desc": "Programming interface for the Nucleo-64 board with the STM32WB55 microcontroller"
+        }
+    },
+    "l476": {
+        "fr": {
+            "title": "Vittascience — NUCLEO-L476RG",
+            "desc": "Interface de programmation pour la carte Nucleo-64 avec le microcontrôleur STM32L476RG"
+        },
+        "en": {
+            "title": "Vittascience — NUCLEO-L476RG",
+            "desc": "Programming interface for the Nucleo-64 board with the STM32L476RG microcontroller"
+        }
+    },
+    "buddy": {
+        "fr": {
+            "title": "Vittascience — Buddy",
+            "desc": "Interface de programmation pour le robot Buddy de Blue Frog Robotics."
+        },
+        "en": {
+            "title": "Vittascience — Buddy",
+            "desc": "Programming interface for the Buddy robot from Blue Frog Robotics."
+        }
+    },
+    "ti83": {
+        "fr": {
+            "title": "Vittascience - TI-83 Premium CE",
+            "desc": "Interface de programmation pour la calculatrice et les cartes BBC micro:bit ou TI Innovator™ Hub"
+        },
+        "en": {
+            "title": "Vittascience - TI-83 Premium CE",
+            "desc": "Programming interface for the calculator and the BBC micro:bit or TI Innovator™ Hub boards"
+        }
+    },
+    "mbot": {
+        "fr": {
+            "title": "Vittascience — mBot",
+            "desc": "Interface de programmation pour le robot mBot de Makeblock."
+        },
+        "en": {
+            "title": "Vittascience — mBot",
+            "desc": "Programming interface for the mBot robot from Makeblock."
+        }
+    },
+    "esp32": {
+        "fr": {
+            "title": "Vittascience — ESP32",
+            "desc": "Interface de programmation pour les cartes ESP32 (Wemos D1R32, NodeMCU, ESP32-CAM, Ilo Robot, ...)"
+        },
+        "en": {
+            "title": "Vittascience — ESP32",
+            "desc": "Programming interface for ESP32 boards (Wemos D1R32, NodeMCU, ESP32-CAM, Ilo Robot, ...)"
+        }
+    },
+    "GalaxiaCircuitPython": {
+        "fr": {
+            "title": "Vittascience — Galaxia",
+            "desc": "Interface de programmation pour la carte Thingz-Galaxia"
+        },
+        "en": {
+            "title": "Vittascience — Galaxia",
+            "desc": "Programming interface for the Thingz-Galaxia board"
+        }
+    },
+    "galaxia": {
+        "fr": {
+            "title": "Vittascience — Galaxia",
+            "desc": "Interface de programmation pour la carte Galaxia"
+        },
+        "en": {
+            "title": "Vittascience — Galaxia",
+            "desc": "Programming interface for the Galaxia board"
+        }
+    },
+    "raspberrypi": {
+        "fr": {
+            "title": "Vittascience — Raspberry Pi",
+            "desc": "Interface de programmation pour la carte Raspberry Pi."
+        },
+        "en": {
+            "title": "Vittascience — Raspberry Pi",
+            "desc": "Programming interface for the Raspberry Pi board."
+        }
+    },
+    "niryo": {
+        "fr": {
+            "title": "Vittascience — Niryo",
+            "desc": "Interface de programmation pour le robot Niryo Ned2."
+        },
+        "en": {
+            "title": "Vittascience — Niryo",
+            "desc": "Programming interface for the Niryo Ned2 robot."
+        }
+    },
+    "nao": {
+        "fr": {
+            "title": "Vittascience — NAO",
+            "desc": "Interface de programmation pour le robot NAO v6."
+        },
+        "en": {
+            "title": "Vittascience — NAO",
+            "desc": "Programming interface for the NAO v6 robot."
+        }
+    },
+    "m5stack": {
+        "fr": {
+            "title": "Vittascience — M5Stack",
+            "desc": "Interface de programmation pour la carte M5Stack"
+        },
+        "en": {
+            "title": "Vittascience — M5Stack",
+            "desc": "Programming interface for the M5Stack board"
+        }
+    },
+    "pico": {
+        "fr": {
+            "title": "Vittascience — Pico",
+            "desc": "Interface de programmation pour la carte Raspberry Pi Pico."
+        },
+        "en": {
+            "title": "Vittascience — Pico",
+            "desc": "Programming interface for the Raspberry Pi Pico board."
+        }
+    },
+    "cyberpi": {
+        "fr": {
+            "title": "Vittascience — CyberPi",
+            "desc": "Interface de programmation pour la carte CyberPi et le robot mBot2"
+        },
+        "en": {
+            "title": "Vittascience — CyberPi",
+            "desc": "Programming interface for the CyberPi board and mBot2 robot"
+        }
+    },
+    "eliobot": {
+        "fr": {
+            "title": "Vittascience — Eliobot",
+            "desc": "Interface de programmation pour le robot Eliobot"
+        },
+        "en": {
+            "title": "Vittascience — Eliobot",
+            "desc": "Programming interface for the Eliobot robot"
+        }
+    },
+    "thymio": {
+        "fr": {
+            "title": "Vittascience — Thymio",
+            "desc": "Interface de programmation pour le robot Thymio"
+        },
+        "en": {
+            "title": "Vittascience — Thymio",
+            "desc": "Programming interface for the Thymio robot"
+        }
+    },
+    "quickpi": {
+        "fr": {
+            "title": "Vittascience — QuickPi",
+            "desc": "Interface de programmation pour la carte QuickPi"
+        },
+        "en": {
+            "title": "Vittascience — QuickPi",
+            "desc": "Programming interface for the QuickPi board"
+        }
+    },
+    "web": {
+        "fr": {
+            "title": "Vittascience — Web",
+            "desc": "Interface qui permet l’initiation à la création de page web à l'aide de HTML, CSS et JS."
+        },
+        "en": {
+            "title": "Vittascience — Web",
+            "desc": "Interface that allows the introduction to the creation of web pages using HTML, CSS and JS."
+        }
+    },
+    "ai": {
+        "fr": {
+            "title": "Vittascience — Introduction à l'Intelligence Artificielle",
+            "desc": "Explorez notre interface d'entraînement à l'intelligence artificielle, idéale pour débuter et comprendre les concepts fondamentaux de l'IA."
+        },
+        "en": {
+            "title": "Vittascience — Introduction to Artificial Intelligence",
+            "desc": "Explore our AI training interface, perfect for beginners to learn and understand the fundamental concepts of artificial intelligence."
+        }
+    },
+    "sphero": {
+        "fr": {
+            "title": "Vittascience — Sphero",
+            "desc": "Interface de programmation pour le robot Sphero Mini"
+        },
+        "en": {
+            "title": "Vittascience — Sphero",
+            "desc": "Programming interface for Sphero Mini robot"
+        }
+    },
+    "lotibot": {
+        "fr": {
+            "title": "Vittascience — Loti-bot",
+            "desc": "Interface de programmation pour le robot Loti-bot"
+        },
+        "en": {
+            "title": "Vittascience — Loti-bot",
+            "desc": "Programming interface for Loti-bot robot"
+        }
+    },
+    "bluebot": {
+        "fr": {
+            "title": "Vittascience — Blue-bot",
+            "desc": "Interface de programmation pour le robot Blue-bot"
+        },
+        "en": {
+            "title": "Vittascience — Blue-bot",
+            "desc": "Programming interface for Blue-bot robot"
+        }
+    },
+    "legoprime": {
+        "fr": {
+            "title": "Vittascience — LEGO® Education SPIKE™ Prime",
+            "desc": "Interface de programmation pour LEGO® Education SPIKE™ Prime"
+        },
+        "en": {
+            "title": "Vittascience — LEGO® Education SPIKE™ Prime",
+            "desc": "Programming interface for LEGO® Education SPIKE™ Prime"
+        }
+    },
+    "spike": {
+        "fr": {
+            "title": "Vittascience — LEGO® Education SPIKE™ Essential",
+            "desc": "Interface de programmation pour LEGO® Education SPIKE™ Essential"
+        },
+        "en": {
+            "title": "Vittascience — LEGO® Education SPIKE™ Essential",
+            "desc": "Programming interface for LEGO® Education SPIKE™ Essential"
+        }
+    },
+    "photon": {
+        "fr": {
+            "title": "Vittascience — Photon",
+            "desc": "Interface de programmation pour le robot Photon"
+        },
+        "en": {
+            "title": "Vittascience — Photon",
+            "desc": "Programming interface for Photon robot"
+        }
+    },
+    "codey": {
+        "fr": {
+            "title": "Vittascience — Codey",
+            "desc": "Interface de programmation pour la carte Codey et le robot Rocky"
+        },
+        "en": {
+            "title": "Vittascience — Codey",
+            "desc": "Programming interface for the Codey board and mBot2 robot"
+        }
+    },
+    "steami": {
+        "fr": {
+            "title": "Vittascience — STeaMi",
+            "desc": "Interface de programmation pour la carte STeaMi avec le microcontrôleur STM32WB55"
+        },
+        "en": {
+            "title": "Vittascience — STeaMi",
+            "desc": "Programming interface for the STeaMi board with the STM32WB55 microcontroller"
+        }
+    },
+    "alphai": {
+        "fr": {
+            "title": "Vittascience — AlphAI",
+            "desc": "Interface de programmation pour le robot AlphAI"
+        },
+        "en": {
+            "title": "Vittascience — AlphAI",
+            "desc": "Programming interface for the AlphAI robot"
+        }
+    },
+    "arduinoq": {
+        "fr": {
+            "title": "Vittascience — Arduino UNO Q",
+            "desc": "Interface de programmation pour la carte Arduino UNO Q"
+        },
+        "en": {
+            "title": "Vittascience — Arduino UNO Q",
+            "desc": "Programming interface for the Arduino UNO Q board"
+        }
+    },
+     "primastem": {
+        "fr": {
+            "title": "Vittascience — primaSTEM",
+            "desc": "Interface de programmation pour le robot primaSTEM"
+        },
+        "en": {
+            "title": "Vittascience — primaSTEM",
+            "desc": "Programming interface for primaSTEM robot"
+        }
+    },
+    "matatalab": {
+        "fr": {
+            "title": "Vittascience — Matatalab",
+            "desc": "Interface de programmation pour le robot MatataBot de Matatalab"
+        },
+        "en": {
+            "title": "Vittascience — Matatalab",
+            "desc": "Programming interface for the Matatalab MatataBot robot"
+        }
+    },
+    "skykick": {
+        "fr": {
+            "title": "Vittascience — SkyKick Evo",
+            "desc": "Interface de programmation pour le drone SkyKick Evo"
+        },
+        "en": {
+            "title": "Vittascience — SkyKick Evo",
+            "desc": "Programming interface for the SkyKick Evo drone"
+        }
+    },
+    "unihiker": {
+        "fr": {
+            "title": "Vittascience — UNIHIKER",
+            "desc": "Interface de programmation pour les cartes UNIHIKER M10 et K10"
+        },
+        "en": {
+            "title": "Vittascience — UNIHIKER",
+            "desc": "Programming interface for the UNIHIKER M10 and K10 boards"
+        }
+    },
+    "picaxe": {
+        "fr": {
+            "title": "Vittascience — PICAXE",
+            "desc": "Interface de programmation par blocs pour les cartes PICAXE (AutoProgX2, 08M2, 14M2, 18M2, 20M2, 20X2, 28X2, 40X2)"
+        },
+        "en": {
+            "title": "Vittascience — PICAXE",
+            "desc": "Block programming interface for PICAXE boards (AutoProgX2, 08M2, 14M2, 18M2, 20M2, 20X2, 28X2, 40X2)"
+        }
+    },
+    "learn": {
+        "fr": {
+            "title": "Vittascience — Apprendre à coder avec nos tutoriels",
+            "desc": "Explorez nos tutoriels interactifs pour apprendre la programmation, créés par Vittascience et notre communauté. Un apprentissage collaboratif et accessible à tous !"
+        },
+        "en": {
+            "title": "Vittascience — Learn to code with our tutorials",
+            "desc": "Explore our interactive tutorials to learn programming, created by Vittascience and our community. Collaborative and accessible learning for everyone!"
+        }
+    },
+    "plugin": {
+        "fr": {
+            "title": "Vittascience — Plugins non nécessaires",
+            "desc": "Les interfaces Vittascience fonctionnent sans plugin : il n'y a rien à installer."
+        },
+        "en": {
+            "title": "Vittascience — No plugin required",
+            "desc": "Vittascience interfaces work without any plugin: there is nothing to install."
+        }
+    },
+    "classroom": {
+        "fr": {
+            "title": "Vittascience — Classroom",
+            "desc": "Gérez vos classes et vos élèves avec notre module Classe."
+        },
+        "en": {
+            "title": "Vittascience — Classroom",
+            "desc": "Manage your classes and students with our Classroom module."
+        }
+    },
+    "support": {
+        "fr": {
+            "title": "Vittascience — Support et assistance",
+            "desc": "Besoin d'aide ? Contactez notre équipe pour toute question technique ou demande d'assistance concernant notre site ou nos services."
+        },
+        "en": {
+            "title": "Vittascience — Support and Assistance",
+            "desc": "Need help? Contact our team for any technical question or assistance regarding our website or services."
+        }
+    },
+    "videos": {
+        "fr": {
+            "title": "Vittascience — Vidéos",
+            "desc": "Découvrez nos vidéos."
+        },
+        "en": {
+            "title": "Vittascience — Videos",
+            "desc": "Discover our videos."
+        }
+    },
+    "faq": {
+        "fr": {
+            "title": "Vittascience — Foire aux questions",
+            "desc": "Trouvez des réponses à vos questions fréquentes concernant notre plateforme, nos outils et nos services."
+        },
+        "en": {
+            "title": "Vittascience — Frequently Asked Questions",
+            "desc": "Find answers to common questions about our platform, tools, and services."
+        }
+    },
+    "forum": {
+        "fr": {
+            "title": "Vittascience — Forum",
+            "desc": "Forum de Vittascience - vous pouvez discuter ici avec d'autres utilisateurs."
+        },
+        "en": {
+            "title": "Vittascience — Forum",
+            "desc": "Vittascience's forum - here you can discuss with other users."
+        }
+    },
+    "glossary": {
+        "fr": {
+            "title": "Vittascience — Glossaire",
+            "desc": "Glossaire de Vittascience - accédez aux wikis des différentes interfaces de programmation."
+        },
+        "en": {
+            "title": "Vittascience — Glossary",
+            "desc": "Vittascience's glossary - access the different wikis of programming interfaces."
+        }
+    },
+    "wiki": {
+        "fr": {
+            "title": "Vittascience — Wiki",
+            "desc": "Wiki de Vittascience, où vous pouvez accéder aux explications à propos des différents blocs des interfaces de programmation."
+        },
+        "en": {
+            "title": "Vittascience — Wiki",
+            "desc": "Vittascience's wiki, where you can access explanations about the different blocks of interfaces."
+        }
+    },
+    "tips": {
+        "fr": {
+            "title": "Vittascience — Astuces",
+            "desc": "Astuces de Vittascience pour utiliser les interfaces."
+        },
+        "en": {
+            "title": "Vittascience — Tips",
+            "desc": "Vittascience's tips for using interfaces."
+        }
+    },
+    "winky": {
+        "fr": {
+            "title": "Vittascience — Winky",
+            "desc": "Interface de programmation pour le robot Winky"
+        },
+        "en": {
+            "title": "Vittascience — Winky",
+            "desc": "Programming interface for the Winky robot"
+        }
+    },
+    "pricing": {
+        "fr": {
+            "title": "Vittascience — Tarifs et abonnements",
+            "desc": "Découvrez les différentes formules et tarifs des abonnements Vittascience pour les enseignants, établissements et makers."
+        },
+        "en": {
+            "title": "Vittascience — Pricing and Plans",
+            "desc": "Explore Vittascience subscription plans and pricing for teachers, schools, and makers."
+        }
+    },
+    "EduUp": {
+        "fr": {
+            "title": "Vittascience — Lauréat du concours EduUp",
+            "desc": "Vittascience est fière d'être le lauréat du concours EduUp, une compétition visant à promouvoir l'innovation en éducation grâce aux technologies."
+        },
+        "en": {
+            "title": "Vittascience — Winner of the EduUp Competition",
+            "desc": "Vittascience is proud to be the winner of the EduUp competition, a contest aimed at promoting innovation in education through technology."
+        }
+    },
+    "partners": {
+        "fr": {
+            "title": "Vittascience — Nos Partenaires",
+            "desc": "Découvrez nos partenaires clés et les collaborations qui nous permettent d'innover et d'offrir des solutions éducatives de qualité."
+        },
+        "en": {
+            "title": "Vittascience — Our Partners",
+            "desc": "Explore our key partners and collaborations that enable us to innovate and provide high-quality educational solutions."
+        }
+    },
+    "gar": {
+        "fr": {
+            "title": "Vittascience — Gestionnaire d'Accès aux Ressources numériques",
+            "desc": "Découvrez le GAR, une plateforme innovante pour la gestion des accès aux ressources numériques dans l'éducation et la programmation."
+        },
+        "en": {
+            "title": "Vittascience — Digital Resource Access Manager",
+            "desc": "Discover GAR, an innovative platform for managing access to digital resources in education and programming."
+        }
+    },
+    "capytale": {
+        "fr": {
+            "title": "Vittascience — Partenariat avec Capytale",
+            "desc": "Découvrez notre partenariat avec Capytale pour offrir des solutions éducatives innovantes en programmation et sciences à travers des outils interactifs."
+        },
+        "en": {
+            "title": "Vittascience — Partnership with Capytale",
+            "desc": "Learn about our partnership with Capytale to provide innovative educational solutions in programming and science through interactive tools."
+        }
+    },
+    "ma": {
+        "fr": {
+            "title": "Vittascience — Commande par Mandat Administratif",
+            "desc": "Établissement relevant de la comptabilité publique ? Découvrez comment commander le matériel Vittascience et régler par mandat administratif, étape par étape."
+        },
+        "en": {
+            "title": "Vittascience — Order by Administrative Mandate",
+            "desc": "Public accounting institution? Learn step by step how to order Vittascience equipment and pay by administrative mandate."
+        }
+    },
+    "legalNotice": {
+        "fr": {
+            "title": "Vittascience — Mentions légales",
+            "desc": "Découvrez les mentions légales de Vittascience : identité de l’entreprise, responsable de publication, hébergement et informations légales conformes."
+        },
+        "en": {
+            "title": "Vittascience — Legal Notice",
+            "desc": "Read Vittascience’s legal notice: company details, publication director, hosting and legal information."
+        }
+    },
+    "rgpd": {
+        "fr": {
+            "title": "Vittascience — Politique de confidentialité",
+            "desc": "Consultez la politique de confidentialité de Vittascience : collecte, utilisation et protection de vos données personnelles."
+        },
+        "en": {
+            "title": "Vittascience — Privacy Policy",
+            "desc": "Read Vittascience’s privacy policy: how we collect, use, and protect your personal data."
+        }
+    },
+    "kit-airquality": {
+        "fr": {
+            "title": "Vittascience — Kit Qualité de l’Air",
+            "desc": "Découvrez les ressources pédagogiques du kit Qualité de l’Air de Vittascience : tutoriels, programmes et livret officiel."
+        },
+        "en": {
+            "title": "Vittascience — Air Quality Kit",
+            "desc": "Discover the educational resources for the Vittascience Air Quality Kit: tutorials, programs and official booklet."
+        }
+    },
+    "kit-ia": {
+        "fr": {
+            "title": "Vittascience — Kit Intelligence Artificielle",
+            "desc": "Découvrez les ressources pédagogiques du kit Intelligence Artificielle de Vittascience : tutoriels, programmes et livret officiel."
+        },
+        "en": {
+            "title": "Vittascience — Artificial Intelligence Kit",
+            "desc": "Discover the educational resources for the Vittascience Artificial Intelligence Kit: tutorials, programs and official booklet."
+        }
+    },
+    "kit-connectedplant": {
+        "fr": {
+            "title": "Vittascience — Kit Plante Connectée",
+            "desc": "Découvrez les ressources pédagogiques du kit Plante Connectée de Vittascience : tutoriels, programmes et livret officiel."
+        },
+        "en": {
+            "title": "Vittascience — Connected Plant Kit",
+            "desc": "Discover the educational resources for the Vittascience Connected Plant Kit: tutorials, programs and official booklet."
+        }
+    },
+    "kit-cybersecurity": {
+        "fr": {
+            "title": "Vittascience — Kit Cybersécurité",
+            "desc": "Découvrez les ressources pédagogiques du kit Cybersécurité de Vittascience : tutoriels, programmes et livret officiel."
+        },
+        "en": {
+            "title": "Vittascience — Cybersecurity Kit",
+            "desc": "Discover the educational resources for the Vittascience Cybersecurity Kit: tutorials, programs and official booklet."
+        }
+    },
+    "kit-ledrace": {
+        "fr": {
+            "title": "Vittascience — Kit Course de LED",
+            "desc": "Découvrez les ressources pédagogiques du kit Course de LED de Vittascience : tutoriels, programmes et livret officiel."
+        },
+        "en": {
+            "title": "Vittascience — LED Race Kit",
+            "desc": "Discover the educational resources for the Vittascience LED Race Kit: tutorials, programs and official booklet."
+        }
+    },
+    "kit-marsrover": {
+        "fr": {
+            "title": "Vittascience — Kit Robot Martien",
+            "desc": "Découvrez les ressources pédagogiques du kit Robot Martien de Vittascience : tutoriels, programmes et livret officiel."
+        },
+        "en": {
+            "title": "Vittascience — Martian Robot Kit",
+            "desc": "Discover the educational resources for the Vittascience Martian Robot Kit: tutorials, programs and official booklet."
+        }
+    },
+    "kit-micropython": {
+        "fr": {
+            "title": "Vittascience — Kit MicroPython avec la Galaxia",
+            "desc": "Découvrez les ressources pédagogiques du kit MicroPython avec la Galaxia de Vittascience : tutoriels, programmes et livret officiel."
+        },
+        "en": {
+            "title": "Vittascience — MicroPython with the Galaxia Kit",
+            "desc": "Discover the educational resources for the Vittascience MicroPython with the Galaxia Kit: tutorials, programs and official booklet."
+        }
+    },
+    "kit-solarballoon": {
+        "fr": {
+            "title": "Vittascience — Kit Ballon Solaire",
+            "desc": "Découvrez les ressources pédagogiques du kit Ballon Solaire de Vittascience : tutoriels, programmes et livret officiel."
+        },
+        "en": {
+            "title": "Vittascience — Solar Balloon Kit",
+            "desc": "Discover the educational resources for the Vittascience Solar Balloon Kit: tutorials, programs and official booklet."
+        }
+    },
+    "kit-solaroven": {
+        "fr": {
+            "title": "Vittascience — Kit Four Solaire",
+            "desc": "Découvrez les ressources pédagogiques du kit Four Solaire de Vittascience : tutoriels, programmes et livret officiel."
+        },
+        "en": {
+            "title": "Vittascience — Solar Oven Kit",
+            "desc": "Discover the educational resources for the Vittascience Solar Oven Kit: tutorials, programs and official booklet."
+        }
+    },
+    "kit-ventilationalert": {
+        "fr": {
+            "title": "Vittascience — Kit Alerte Ventilation",
+            "desc": "Découvrez les ressources pédagogiques du kit Alerte Ventilation de Vittascience : tutoriels, programmes et livret officiel."
+        },
+        "en": {
+            "title": "Vittascience — Ventilation Alert Kit",
+            "desc": "Discover the educational resources for the Vittascience Ventilation Alert Kit: tutorials, programs and official booklet."
+        }
+    },
+    "kit-weatherstation": {
+        "fr": {
+            "title": "Vittascience — Kit Station Météo",
+            "desc": "Découvrez les ressources pédagogiques du kit Station Météo de Vittascience : tutoriels, programmes et livret officiel."
+        },
+        "en": {
+            "title": "Vittascience — Weather Station Kit",
+            "desc": "Discover the educational resources for the Vittascience Weather Station Kit: tutorials, programs and official booklet."
+        }
+    },
+    "board-uno": {
+        "fr": {
+            "title": "Vittascience — Carte Uno",
+            "desc": "Découvrez les ressources de la carte Uno de Vittascience : tutoriels, programmes d'exemple et vidéos pour démarrer vos projets électroniques."
+        },
+        "en": {
+            "title": "Vittascience — Uno Board",
+            "desc": "Discover the resources for the Vittascience Uno board: tutorials, example programs and videos to get your electronics projects started."
+        }
+    },
+    "board-esp32": {
+        "fr": {
+            "title": "Vittascience — Carte ESP32",
+            "desc": "Découvrez les ressources de la carte EDU ESP32 de Vittascience : tutoriels, programmes d'exemple et vidéos pour vos projets connectés Wi-Fi et BLE."
+        },
+        "en": {
+            "title": "Vittascience — ESP32 Board",
+            "desc": "Discover the resources for the Vittascience EDU ESP32 board: tutorials, example programs and videos for your Wi-Fi and BLE connected projects."
+        }
+    }
+}
